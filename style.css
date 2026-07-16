@@ -1,0 +1,207 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap");
+
+/* Reset and box model */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Complete webpage */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e9f0ff, #f8f9ff);
+    color: #263238;
+    font-family: "Roboto", Arial, sans-serif;
+}
+
+/* Centre the card */
+.page-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+}
+
+/* Main profile card */
+.profile-card {
+    width: 100%;
+    max-width: 500px;
+    background-color: #ffffff;
+    border: 1px solid #e3e7ee;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(31, 45, 61, 0.14);
+    overflow: hidden;
+}
+
+/* Header section */
+.profile-header {
+    padding: 40px 30px 28px;
+    text-align: center;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: #ffffff;
+}
+
+/* Profile image */
+.profile-photo {
+    width: 130px;
+    height: 130px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    margin: 0 auto 18px;
+    border: 5px solid rgba(255, 255, 255, 0.85);
+    border-radius: 50%;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
+}
+
+/* Name */
+.profile-header h1 {
+    margin-bottom: 6px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Profession */
+.profession {
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+/* About section */
+.profile-about {
+    padding: 28px 32px 24px;
+    text-align: center;
+}
+
+.profile-about h2,
+.profile-footer h2 {
+    margin-bottom: 12px;
+    color: #312e81;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.profile-about p {
+    max-width: 420px;
+    margin: 0 auto;
+    color: #5f6b76;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* Footer section */
+.profile-footer {
+    padding: 22px 32px 32px;
+    text-align: center;
+    border-top: 1px solid #edf0f4;
+}
+
+/* Social links container */
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Social link buttons */
+.social-links a {
+    min-width: 120px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 16px;
+    color: #ffffff;
+    background-color: #4f46e5;
+    border: 2px solid #4f46e5;
+    border-radius: 10px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 0.88rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* Social icons */
+.social-links svg {
+    width: 19px;
+    height: 19px;
+    fill: currentColor;
+}
+
+/* Mouse hover effect */
+.social-links a:hover {
+    color: #4f46e5;
+    background-color: #ffffff;
+    box-shadow: 0 7px 16px rgba(79, 70, 229, 0.2);
+    transform: translateY(-3px);
+}
+
+/* Keyboard focus */
+.social-links a:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+/* Small-screen design */
+@media (max-width: 400px) {
+    .page-container {
+        min-height: 100vh;
+        align-items: flex-start;
+        padding: 16px 12px;
+    }
+
+    .profile-card {
+        border-radius: 18px;
+    }
+
+    .profile-header {
+        padding: 30px 20px 24px;
+    }
+
+    .profile-photo {
+        width: 110px;
+        height: 110px;
+    }
+
+    .profile-header h1 {
+        font-size: 1.7rem;
+    }
+
+    .profession {
+        font-size: 0.88rem;
+    }
+
+    .profile-about {
+        padding: 24px 20px 20px;
+    }
+
+    .profile-about p {
+        font-size: 0.94rem;
+        line-height: 1.65;
+    }
+
+    .profile-footer {
+        padding: 20px;
+    }
+
+    .social-links {
+        flex-direction: column;
+    }
+
+    .social-links a {
+        width: 100%;
+    }
+}
